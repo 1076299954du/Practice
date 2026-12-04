@@ -1,3 +1,4 @@
+
 weigt = 78.45
 height = 176
 Bmi = weigt / (height + weigt)
