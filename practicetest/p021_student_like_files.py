@@ -1,6 +1,9 @@
 """统计每个兴趣的学生人数"""
+from pathlib import Path
+
 like_count = {}
-with open("D:\practice\practicetest\datas\many_texts\student_like.txt",encoding="utf-8") as fin:
+data_file = Path(__file__).resolve().parent / "datas" / "many_texts" / "student_like.txt"
+with open(data_file, encoding="utf-8") as fin:
     for line in fin:
         line = line[:-1]
         sname, likes = line.split(" ")

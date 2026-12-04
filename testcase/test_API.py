@@ -5,7 +5,7 @@ class TestApi:
     """获取access token接口"""
 
     def test_get_token(self):
-        url = "：https://api.weixin.qq.com/cgi-bin/token"
+        url = "https://api.weixin.qq.com/cgi-bin/token"
         datas = {
             "grant_type": "client_credential",
             "appid": "wx74a8627810cfa308",
